@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "BaseCamp-CodeChai",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
